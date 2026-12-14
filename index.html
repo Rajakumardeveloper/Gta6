@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b18">
+  <title>Vice City — Player Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <main id="app">
+    <section class="screen hero active" id="home">
+      <div class="sun"></div>
+      <div class="hero-art" aria-hidden="true"></div>
+      <div class="topline"><span>VICE CITY</span><span>FAN-MADE PARODY EXPERIENCE</span></div>
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO THE NEXT CHAPTER</p>
+        <h1 class="logo">GRAND<br><span>THEFT</span> AUTO <b>VI</b></h1>
+        <p class="subtitle">THE CITY IS YOURS.</p>
+        <button class="cta" id="enterBtn">ENTER VICE CITY <span>↗</span></button>
+        <p class="micro">UNOFFICIAL FAN-MADE PARODY · NOT A GAME DOWNLOAD</p>
+      </div>
+      <div class="hero-footer"><span>LOADING YOUR DESTINY</span><span>MIAMI-INSPIRED · 2026</span></div>
+    </section>
+
+    <section class="screen register" id="register">
+      <div class="register-bg"></div>
+      <div class="panel">
+        <p class="eyebrow">VICE CITY ONLINE</p>
+        <h2>CREATE<br><em>PLAYER PROFILE</em></h2>
+        <p class="muted">Enter your details to unlock your city access.</p>
+        <form id="playerForm">
+          <label for="playerName">PLAYER NAME</label>
+          <input id="playerName" name="name" type="text" maxlength="32" placeholder="Your name" autocomplete="off" required>
+          <label for="playerAge">PLAYER AGE</label>
+          <input id="playerAge" name="age" type="number" min="1" max="120" placeholder="Your age" required>
+          <p class="privacy">Your details stay in this browser and are not sent anywhere.</p>
+          <button class="cta wide" type="submit">CONFIRM IDENTITY <span>→</span></button>
+        </form>
+        <button class="back" id="backBtn">← BACK</button>
+      </div>
+      <div class="corner-note">VICE CITY<br>PLAYER SERVICES</div>
+    </section>
+
+    <section class="screen loading" id="loading">
+      <div class="loading-art"></div>
+      <div class="loading-top"><span>GT VI / VICE CITY</span><span>PLAYER ACCESS</span></div>
+      <div class="loading-center">
+        <p class="eyebrow">WELCOME, <span id="welcomeName">PLAYER</span></p>
+        <h2>ENTERING<br><em>VICE CITY</em></h2>
+        <p id="loadingMessage" class="loading-message">Verifying player profile...</p>
+        <div class="progress-track"><div id="progressBar"></div></div>
+        <div class="progress-meta"><span id="progressText">0%</span><span id="loadingStatus">INITIALIZING</span></div>
+      </div>
+      <div class="loading-bottom"><span>PLEASE WAIT</span><span>THIS IS A FAKE LOADING SCREEN</span></div>
+    </section>
+
+    <section class="screen reveal" id="reveal">
+      <img class="prank-gif" src="assets/prank.gif" alt="Funny prank reaction GIF">
+      <div class="reveal-caption">
+        <p>VICE CITY ACCESS DENIED</p>
+        <h2>GOT YOU! 😂</h2>
+        <button class="cta" id="againBtn">PLAY AGAIN ↻</button>
+        <small>Just a prank. No game was downloaded.</small>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
